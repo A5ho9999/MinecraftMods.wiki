@@ -1,4 +1,4 @@
-# Yeeterite Extras
+# Mod Content
 Yeeterite Extras is an add-on for Yeeterite. Containing extra tools, armour and custom items.
 
 Included in the Mod are:
