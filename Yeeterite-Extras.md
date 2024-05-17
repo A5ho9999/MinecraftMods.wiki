@@ -16,3 +16,5 @@ Included in the Mod are:
 - Yeeterite Boots
 - Yeeterite Arrow
 - Yeeterite Membrane
+
+## Crafting Recipes
