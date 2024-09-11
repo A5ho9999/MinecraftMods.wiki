@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This is still a work in progress
+
 # Yeeterite
 Yeeterite is a mod that adds the ability to break bedrock in a more vanilla friendly way without relying on glitches or other setups. 
 
