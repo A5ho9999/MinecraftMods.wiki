@@ -71,11 +71,19 @@ Attack Damage: 14.9<br>
 Attack Speed: 7<br>
 Durability: 6969<br>
 
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
+
 ### Yeeterite Axe
 A Powerful Axe, upgraded from a Netherite Axe using an Upgrade Template<br>
 Attack Damage: 16.9<br>
 Attack Speed: 6.5<br>
 Durability: 6969<br>
+
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
 
 ### Yeeterite Shovel
 A Powerful Shovel, upgraded from a Netherite Shovel using an Upgrade Template<br>
@@ -83,11 +91,19 @@ Attack Damage: 11.9<br>
 Attack Speed: 6<br>
 Durability: 6969<br>
 
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
+
 ### Yeeterite Hoe
 A Powerful Hoe, upgraded from a Netherite Hoe using an Upgrade Template<br>
 Attack Damage: 10.9<br>
 Attack Speed: 6<br>
 Durability: 6969<br>
+
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
 
 ### Yeeterite Hammer
 A Powerful Mining Tool, crafted using 4 Upgrade Templates, 4 Yeeterite Ingots & A Yeeterite Pickaxe<br>
@@ -101,42 +117,76 @@ Built-in Enchants: Dig Size - Increases the Mineable area when used. Switch betw
  - Mode 4: 5x5x2
  - Mode 5: 3x3x3
 
+Can be obtained from:
+- Crafting
+
 ### Yeeterite Yeeter
 An Overly Powerful Mining Tool, crafted using A Yeeterite Axe, Yeeterite Sword, Yeeterite Pickaxe, Yeeterite Hoe & Yeeterite Shovel
 Attack Damage: 22.9<br>
 Attack Speed: 9<br>
 Durability: 6969<br>
 
+Can be obtained from:
+- Crafting
+
 ### Yeeterite Bow
 Durability: 6969<br>
-Built-in Enchants: Void Infinity<br>
+Built-in Enchants: Void Infinity
+- Void Infinity is a custom 'enchantment' that pulls Arrows from the Void when the player has none available in their inventory. These arrows are powerful and disrupt the balance of the world when it hits the target.
+
+Can be obtained from:
+- Crafting
 
 ### Yeeterite Helmet
 Armour: 16<br>
 Armour Toughness: 6.9<br>
 Knockback Resistance: 4.2<br>
 
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
+
 ### Yeeterite Chestplate
 Armour: 16<br>
 Armour Toughness: 6.9<br>
 Knockback Resistance: 4.2<br>
+
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
 
 ### Yeeterite Elytra
 Armour: 16<br>
 Armour Toughness: 6.9<br>
 Knockback Resistance: 4.2<br>
 
+Can be obtained from:
+- Crafting
+
 ### Yeeterite Leggings
 Armour: 16<br>
 Armour Toughness: 6.9<br>
 Knockback Resistance: 4.2<br>
+
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
 
 ### Yeeterite Boots
 Armour: 16<br>
 Armour Toughness: 6.9<br>
 Knockback Resistance: 4.2<br>
 
+Can be obtained from:
+- Crafting
+- Upgrading (Smithing Table) 
+
 ### Yeeterite Arrow
+
+Can be obtained from:
+- Ancient City Loot Chests
+
 ### Yeeterite Membrane
 
-### Crafting Recipes
+Can be obtained from:
+- End City Loot Chests
